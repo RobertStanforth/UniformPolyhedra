@@ -89,12 +89,12 @@ Here we have defined polyhedra in terms of polygons exactly analogous to how we 
 Indeed, we could continue this process through the dimensions to define polytopes etc.
 The lemma on intersections and complements, and its corollaries, apply here too with an identical proof.
 
-**Lemma:** If a polyhedron $A$ contains polyhedral $B$, $C$ as subsets, then:
-1. The intersection B\cap C is also a Polyhedron.
-2. The complement A\B is also a Polyhedron.
-3. The asymmetric difference B\C is also a Polyhedron.
+**Lemma:** If a polyhedron $A$ contains polyhedra $B$, $C$ as subsets, then:
+1. The intersection $B\cap C$ is also a polyhedron.
+2. The complement $A\B$ is also a polyhedron.
+3. The asymmetric difference $B\C$ is also a polyhedron.
 
-**Corollary 1:** If a polyhedron $A$ contains simple polyhedra $B$, $C$ as subsets, then $B$ and $C$ are either disjoint or identical (as sets of Polygons).
+**Corollary 1:** If a polyhedron $A$ contains simple polyhedra $B$, $C$ as subsets, then $B$ and $C$ are either disjoint or identical (as sets of polygons).
 
 **Corollary 2:** Any polyhedron $A$ can be expressed uniquely as the disjoint union of simple polyhedra, which we call its components.
 
@@ -103,7 +103,7 @@ There is one noteworthy generalisation we can make, motivated by Skilling's figu
 **Definition:** A _generalised-edge-polyhedron_ is a set of polygons (called its _faces_) such that:
 * Every edge in the polyhedron (i.e. in the union of its faces) belongs to an even number of its faces.
 
-Part (a) of the above Lemma no longer applies, but we have instead:
+Part (1) of the above Lemma no longer applies, but we have instead:
 
 **Lemma:** If a generalised-edge-polyhedron $A$ contains generalised-edge-polyhedra $B$, $C$ as subsets, then:
 1. If $B$ and $C$ are disjoint, their union $B\cup C$ is also a generalised-edge-polyhedron.
@@ -114,7 +114,7 @@ Part (a) of the above Lemma no longer applies, but we have instead:
 > We start with (3) and deduce the others as special cases.  
 > (3) For any edge $E$ in $(B\setminus C) \cup (C\setminus B)$,  
 > $E$ lies in an even number $2q$ of distinct faces of $B$, and in $2r$ distinct faces of $C$.  
-> Say $E$ lies in $s$ distinct polygons of $B\cap C$.  g
+> Say $E$ lies in $s$ distinct polygons of $B\cap C$.
 > (Note that $B\cap C$ is a set of polygons, but not necessarily a polyhedron.)  
 > Then $E$ lies in $2q-s$ distinct polygons of $B\setminus C$, and in $2r-s$ distinct polygons of $C\setminus B$.  
 > Altogether, $E$ therefore lies in an even number $2(q+r-s)$ of distinct faces of $(B\setminus C) \cup (C\setminus B)$.  

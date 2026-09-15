@@ -34,12 +34,12 @@ Both parts of this definition are necessary to match our prior concept of regula
 
 **Proof:**
 > For any components $C$, $D$ of $P$, choose an element (edge or face respectively) $E$ of $C$, and an element $F$ of $D$.  
-> By hypothesis there is an isometry $g\in G$ such that $g(E) = g(F)$.  
-> $g(C) = \\{g(s): s\in C\\}$, so $g(E)\in g(C)$. Similarly, $g(F)\in g(D)$.  
-> $g(C)$ and $g(D)$ are both components of $P$, and have non-empty intersection.  
-> Therefore $g(C) = g(D)$.  
+> By hypothesis there is an isometry $g\in G$ such that $g(E) = F$.  
+> $g(C) = \\{g(s): s\in C\\}$, so $F = g(E)\in g(C)$.  
+> $g(C)$ and $D$ are both components of $P$, and both contain $F$.  
+> Therefore $g(C) = D$.  
 
-We will be interested in studying different subsets of Polyhedra according to different levels of regularity:
+We will be interested in studying different subsets of polyhedra according to different levels of regularity:
 
 **Definition:** A polyhedron is:
 * _Uniform_ if its faces are all regular, and its symmetry group acts transitively on its vertices and on its components.
@@ -54,8 +54,8 @@ The following (non-standard) terminology will be useful to set apart the "snub" 
 
 **Definition:** A face $F$ of a polyhedron $P$ is _uniformly embedded_ in $P$ if its embedding symmetry group acts transitively on the vertices of $F$.
 
-**Lemma:** The set $S=\bigcup P$ of vertices a regular polygon $P$ lie on a circle, which we call the Circumcircle of $P$.
-All isometries in the symmetry group of $P$ map the circumcircle into itself, and in particular fix its Circumcentre $G$.
+**Lemma:** The set $S=\bigcup P$ of vertices a regular polygon $P$ lie on a circle, which we call the _circumcircle_ of $P$.
+All isometries in the symmetry group of $P$ map the circumcircle into itself, and in particular fix its _circumcentre_ $G$.
 
 **Proof:**
 > Introduce the centroid $G = (1/|S|) \sum_{V\in S} V$.  
@@ -66,10 +66,10 @@ All isometries in the symmetry group of $P$ map the circumcircle into itself, an
 > $|U-G| = |g(U)-g(G)| = |V-G|$  
 > Therefore all vertices of $P$ are equidistant from $G$.  
 
-**Lemma:** The set $S=\bigcup\bigcup P$ of vertices of a uniform polyhedron $P$ lie on a sphere, which we call the Circumsphere of $P$.
-All isometries of the symmetry group of $P$ map the circumsphere into itself, and in particular fix its Circumcentre $G$.
+**Lemma:** The set $S=\bigcup\bigcup P$ of vertices of a uniform polyhedron $P$ lie on a sphere, which we call the _circumsphere_ of $P$.
+All isometries of the symmetry group of $P$ map the circumsphere into itself, and in particular fix its _circumcentre_ $G$.
 
-**Proof:** The same argument as the previous lemma applies, because we only use transitivity on the Vertices.
+**Proof:** The same argument as the previous lemma applies, because we only use transitivity on the vertices.
 
 **Lemma:** All edges of a uniform polyhedron have the same length.
 
@@ -97,7 +97,8 @@ All isometries of the symmetry group of $P$ map the circumsphere into itself, an
 > > Suppose $V$ is a vertex of $F\cap G$ contained in only one edge $D=\\{U,V\\}$.
 > > Let $\\{V,W\\}$ and $\\{V,X\\}$ be the unique other edge of $F$ and $G$ respectively containing $V$.
 > > $U,W,X$ all lie on the same circumcircle (that of $F,G$), and are equidistant from $V$. There can only be two such points, so $W=X$.
-> > Hence $\\{V,W\\}=\\{V,X\\}\in F\cap G$, contradicting choice of $V$.
+> > Hence $\\{V,W\\}=\\{V,X\\}\in F\cap G$, contradicting choice of $V$.  
+>
 > $F\cap G$ is non-empty because it contains $E$, and is a subset of the simple polygons $F$ and $G$, so equals both $F$ and $G$.
 >
 > Hence $F=G$.
@@ -105,7 +106,7 @@ All isometries of the symmetry group of $P$ map the circumsphere into itself, an
 Note:
 1. This "rigidity" kind of argument will be used many times in what follows. It captures the idea of there being only one way in which an arrangement can unfold from a given starting point. It avoids having to define the actual _process_, though, by jumping straight to an analysis of the end result.
 
-**Definition:** The Vertex Figure $VF(P)$ of a uniform polyhedron $P$ is a polygon constructed as follows:
+**Definition:** The _vertex figure_ $VF(P)$ of a uniform polyhedron $P$ is a polygon constructed as follows:
 > For a vertex $V$ of $P$, let $S = \\{W: \\{V, W\\} \in \bigcup P\\}$ be the set of vertices directly connected to $V$ by an edge of $P$.  
 > All vertices in $S$ are equidistant from $V$, and also equidistant from the circumcentre of $P$, so lie in a circle.  
 > Define $VF(P) = \\{\\{U, W\\} : (\exists F\in P) \\{\\{U, V\\}, \\{V, W\\}\\}\subseteq F\\}$. In other words, its edges are those $\\{U, W\\}$ for which both $\\{U, V\\}$ and $\\{V, W\\}$ belong to the same face of $P$. (Note that $\\{U, W\\}$ itself need not be an edge of $P$, and will only be so if the corresponding face of $P$ happens to be a triangle.)  
@@ -113,7 +114,7 @@ Note:
 > > All elements $W$ in $S$ belong to $VF(P)$, by considering one of the faces of $P$ containing edge $\\{V, W\\}$.  
 > > The elements of $VF(P)$ are coplanar, lying as they do in a circle.  
 > > Edges $\\{U, W\\}$ of $VF(P)$ are in one-to-one correspondence with faces of $P$ containing $V$.  
-> > Two such elements intersect, say $\\{U, W\\}$ and $\\{U, X\\}$, if and only if their corresponding Faces share an edge ($\\{V, U\\}$).  
+> > Two such elements intersect, say $\\{U, W\\}$ and $\\{U, X\\}$, if and only if their corresponding faces share an edge ($\\{V, U\\}$).  
 >
 > By transitivity over the vertices, we obtain the same vertex figure (up to congruence) regardless of which vertex $V$ we originally chose.  
 
