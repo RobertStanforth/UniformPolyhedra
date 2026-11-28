@@ -91,8 +91,8 @@ The lemma on intersections and complements, and its corollaries, apply here too 
 
 **Lemma:** If a polyhedron $A$ contains polyhedra $B$, $C$ as subsets, then:
 1. The intersection $B\cap C$ is also a polyhedron.
-2. The complement $A\B$ is also a polyhedron.
-3. The asymmetric difference $B\C$ is also a polyhedron.
+2. The complement $A\setminus B$ is also a polyhedron.
+3. The asymmetric difference $B\setminus C$ is also a polyhedron.
 
 **Corollary 1:** If a polyhedron $A$ contains simple polyhedra $B$, $C$ as subsets, then $B$ and $C$ are either disjoint or identical (as sets of polygons).
 
